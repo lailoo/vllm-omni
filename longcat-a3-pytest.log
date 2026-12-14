@@ -1,0 +1,87 @@
+Mon Dec 14 16:35:40 UTC 2026
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-8.4.2, pluggy-1.7.0 -- /usr/local/python3.12.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /review/job0/src
+configfile: pyproject.toml
+plugins: hydra-core-1.3.8, timeout-2.4.0, subtests-0.15.0, shard-0.1.2, mock-3.17.0, asyncio-1.5.0, xdist-3.6.1, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 13 items
+Running 13 items in this shard: tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields0-speaker_embedding], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields1-num_inference_steps], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields2-guidance_scale], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_zero_seed_is_allowed, tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields0-Input text cannot be empty], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields1-Use voice='default' or supply reference audio and its transcript], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields2-Provide both ref_audio and ref_text for voice cloning], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields3-Provide both ref_audio and ref_text for voice cloning], tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_build_passes_paired_reference_and_sample_rate, tests/diffusion/models/test_longcat_audiodit2.py::test_omitted_seed_uses_request_seed, tests/diffusion/models/test_longcat_audiodit2.py::test_generator_supplies_seed, tests/diffusion/models/test_longcat_audiodit2.py::test_reference_and_seed_are_request_local[16000], tests/diffusion/models/test_longcat_audiodit2.py::test_reference_and_seed_are_request_local[24000]
+
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields0-speaker_embedding] PASSED [  7%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields1-num_inference_steps] PASSED [ 15%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_unsupported_controls_are_rejected[fields2-guidance_scale] PASSED [ 23%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_zero_seed_is_allowed PASSED [ 30%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields0-Input text cannot be empty] PASSED [ 38%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields1-Use voice='default' or supply reference audio and its transcript] PASSED [ 46%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields2-Provide both ref_audio and ref_text for voice cloning] PASSED [ 53%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_invalid_request_is_rejected[fields3-Provide both ref_audio and ref_text for voice cloning] PASSED [ 61%]
+tests/entrypoints/openai_api/test_longcat_audiodit2_adapter.py::test_build_passes_paired_reference_and_sample_rate PASSED [ 69%]
+tests/diffusion/models/test_longcat_audiodit2.py::test_omitted_seed_uses_request_seed PASSED [ 76%]
+tests/diffusion/models/test_longcat_audiodit2.py::test_generator_supplies_seed PASSED [ 84%]
+tests/diffusion/models/test_longcat_audiodit2.py::test_reference_and_seed_are_request_local[16000] PASSED [ 92%]
+tests/diffusion/models/test_longcat_audiodit2.py::test_reference_and_seed_are_request_local[24000] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+vllm_omni/protocol/realtime/audio.py:17
+  /review/job0/src/vllm_omni/protocol/realtime/audio.py:17: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+    from audioop import alaw2lin, lin2alaw, lin2ulaw, ulaw2lin
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+======================== 13 passed, 4 warnings in 6.31s ========================
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-8.4.2, pluggy-1.7.0 -- /usr/local/python3.12.13/bin/python3
+cachedir: .pytest_cache
+rootdir: /review/job0/src
+configfile: pyproject.toml
+plugins: hydra-core-1.3.8, timeout-2.4.0, subtests-0.15.0, shard-0.1.2, mock-3.17.0, asyncio-1.5.0, xdist-3.6.1, anyio-4.16.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 14 items
+Running 14 items in this shard: tests/e2e/online_serving/test_longcat_audiodit2.py::test_tied_embeddings_and_rotary_buffers_after_real_checkpoint_load[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_explicit_seed_is_deterministic[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_english_speech_without_seed[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_unsupported_controls_return_bad_request[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_concurrent_seeds_match_serial_outputs[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_requires_paired_reference[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_resamples_16khz_reference[dmdr], tests/e2e/online_serving/test_longcat_audiodit2.py::test_tied_embeddings_and_rotary_buffers_after_real_checkpoint_load[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_explicit_seed_is_deterministic[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_english_speech_without_seed[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_unsupported_controls_return_bad_request[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_concurrent_seeds_match_serial_outputs[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_requires_paired_reference[nft], tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_resamples_16khz_reference[nft]
+
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_tied_embeddings_and_rotary_buffers_after_real_checkpoint_load[dmdr] PASSED [  7%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_explicit_seed_is_deterministic[dmdr] PASSED [ 14%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_english_speech_without_seed[dmdr] PASSED [ 21%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_unsupported_controls_return_bad_request[dmdr] PASSED [ 28%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_concurrent_seeds_match_serial_outputs[dmdr] PASSED [ 35%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_requires_paired_reference[dmdr] PASSED [ 42%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_resamples_16khz_reference[dmdr] PASSED [ 50%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_tied_embeddings_and_rotary_buffers_after_real_checkpoint_load[nft] PASSED [ 57%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_explicit_seed_is_deterministic[nft] PASSED [ 64%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_english_speech_without_seed[nft] PASSED [ 71%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_unsupported_controls_return_bad_request[nft] PASSED [ 78%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_concurrent_seeds_match_serial_outputs[nft] PASSED [ 85%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_requires_paired_reference[nft] PASSED [ 92%]
+tests/e2e/online_serving/test_longcat_audiodit2.py::test_voice_cloning_resamples_16khz_reference[nft] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+================== 14 passed, 3 warnings in 282.08s (0:04:42) ==================
+Mon Dec 14 16:41:29 UTC 2026
