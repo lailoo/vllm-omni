@@ -1,0 +1,108 @@
+{
+  "device": "Ascend910_9382",
+  "threads": 4,
+  "module": "encoder.block.1.block.2.block.1",
+  "shape": [
+    1,
+    2,
+    8000
+  ],
+  "runs": [
+    {
+      "name": "official_native",
+      "before": false,
+      "during": false,
+      "after": false,
+      "conv": {
+        "total": 1024000,
+        "nonfinite": 0,
+        "max_abs": 1.2376208305358887,
+        "finite_max_abs": 1.2376208305358887
+      },
+      "output": {
+        "total": 512,
+        "nonfinite": 0,
+        "max_abs": 5.135406970977783,
+        "finite_max_abs": 5.135406970977783
+      }
+    },
+    {
+      "name": "patched",
+      "before": true,
+      "during": false,
+      "after": true,
+      "conv": {
+        "total": 1024000,
+        "nonfinite": 0,
+        "max_abs": 1.2376208305358887,
+        "finite_max_abs": 1.2376208305358887,
+        "max_abs_diff": 0.0
+      },
+      "output": {
+        "total": 512,
+        "nonfinite": 0,
+        "max_abs": 5.135406970977783,
+        "finite_max_abs": 5.135406970977783,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "name": "patched",
+      "before": false,
+      "during": false,
+      "after": false,
+      "conv": {
+        "total": 1024000,
+        "nonfinite": 0,
+        "max_abs": 1.2376208305358887,
+        "finite_max_abs": 1.2376208305358887,
+        "max_abs_diff": 0.0
+      },
+      "output": {
+        "total": 512,
+        "nonfinite": 0,
+        "max_abs": 5.135406970977783,
+        "finite_max_abs": 5.135406970977783,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "name": "patched",
+      "before": true,
+      "during": false,
+      "after": true,
+      "conv": {
+        "total": 1024000,
+        "nonfinite": 0,
+        "max_abs": 1.2376208305358887,
+        "finite_max_abs": 1.2376208305358887,
+        "max_abs_diff": 0.0
+      },
+      "output": {
+        "total": 512,
+        "nonfinite": 0,
+        "max_abs": 5.135406970977783,
+        "finite_max_abs": 5.135406970977783,
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "name": "official_default",
+      "before": true,
+      "during": true,
+      "after": true,
+      "conv": {
+        "total": 1024000,
+        "nonfinite": 0,
+        "max_abs": 3.043671728156512e+25,
+        "finite_max_abs": 3.043671728156512e+25
+      },
+      "output": {
+        "total": 512,
+        "nonfinite": 192,
+        "max_abs": null,
+        "finite_max_abs": 2.9431935543790734e+21
+      }
+    }
+  ]
+}
