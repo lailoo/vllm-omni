@@ -1,0 +1,19 @@
+{
+  "sha256": "07e42cbb9d7aaa55f0aab1079d62515cac64831c56ad82af4f8042878d51d1ac",
+  "pcm": "a3ad8b6be2e3f8f3467274c95a8f01ab100bc855eb07b3aa3305930b7b8b6da9",
+  "size": [
+    576,
+    1024
+  ],
+  "black_frames": 0,
+  "first_black": null,
+  "min_y": 128.721,
+  "max_y": 131.275,
+  "changed_after_first_pair": 23,
+  "frames": 25,
+  "fps": 24,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "audio_sample_rate": 48000,
+  "non_silent_audio": true
+}

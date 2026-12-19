@@ -1,0 +1,8 @@
+{"event":"pipeline","device":"npu:0","npu_name":"Ascend910_9382","avatar_fast":true,"text_encoder_device":"cpu"}
+{"event":"dac_loaded","device":"cpu","weight_device":"cpu","weight_dtype":"torch.float32","native_cpu_convolutions":true,"mkldnn_enabled":true}
+{"event":"dac_forward","device":"cpu","weight_device":"cpu","input_device":"cpu","native_cpu_convolutions":true,"mkldnn_enabled":false}
+{"event":"dac_encode_return","mkldnn_before":true,"mkldnn_after":true}
+{"event":"dac_forward","device":"cpu","weight_device":"cpu","input_device":"cpu","native_cpu_convolutions":true,"mkldnn_enabled":false}
+{"event":"dac_encode_return","mkldnn_before":true,"mkldnn_after":true}
+{"event":"dac_forward","device":"cpu","weight_device":"cpu","input_device":"cpu","native_cpu_convolutions":true,"mkldnn_enabled":false}
+{"event":"dac_encode_return","mkldnn_before":true,"mkldnn_after":true}
