@@ -1,0 +1,55 @@
+{
+  "commit": "2ab8ea8e4f95f3a9e0a53a08c1c39075deedadfa",
+  "base": "c4a03d64c33ac8755d62dedd528bfb76dd015a94",
+  "device": "Ascend910_9382",
+  "physical_chip_index": 8,
+  "logical_npu_count": 1,
+  "driver": "26.1.1",
+  "vllm": "0.35.0",
+  "pytorch": "2.13.0+cpu",
+  "torch_npu": "2.13.0.post1",
+  "image": "quay.nju.edu.cn/ascend/vllm-omni:v0.35.0rc1-a3",
+  "image_digest": "sha256:18429f0adf22cae226dd59cd1049b4a3c9d70b53deaa5dc833584d315d102117",
+  "checkpoint": "GensPI/Vidu-S3",
+  "asset_digests": "https://github.com/lailoo/vllm-omni/blob/266dfcd7b1a7401bc48ce16dc398e08eecc5829d/weight-digests.json",
+  "image_input": "avatar_example_image.png",
+  "audio_input": "avatar_example_audio.wav",
+  "prompt": "The person looks toward the camera and speaks naturally with small head movements.",
+  "seed": 42,
+  "frames": 25,
+  "preset": "384",
+  "model_variant": "avatar-mini",
+  "text_encoder_device": "cpu",
+  "dac_placement_observed": "cpu",
+  "cpu_dac_encodes_restoring_onednn": 3,
+  "black_intervals_detected": 0,
+  "decode": "full video and audio",
+  "tests": {
+    "marker": "cpu or (A3 and npu and cards_1)",
+    "passed": 393,
+    "deselected": 39
+  },
+  "video": "avatar-mini-2ab8ea8.mp4",
+  "sha256": "5e8501054d8920d5a3ff6a7ca92617a6003e039eec45afac255596eae2090932",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 576,
+      "height": 1024,
+      "r_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "1.041667",
+      "nb_read_frames": "25"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "1.041667",
+      "nb_read_frames": "49"
+    }
+  ]
+}
