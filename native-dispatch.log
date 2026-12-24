@@ -1,0 +1,11 @@
+VIDU_DAC {"placement": "cpu", "native_convolutions": true, "onednn_during": false, "onednn_before": true, "onednn_after": true}
+VIDU_DAC {"placement": "cpu", "native_convolutions": true, "onednn_during": false, "onednn_before": true, "onednn_after": true}
+VIDU_DAC {"placement": "cpu", "native_convolutions": true, "onednn_during": false, "onednn_before": true, "onednn_after": true}
+VIDU_IMPL vidu_s3.backbone npu_fusion_attention -
+VIDU_IMPL vidu_s3.backbone attention_forward fused_attn_score
+VIDU_IMPL int8 npu_weight_quant_batchmatmul 64
+VIDU_IMPL int8 npu_weight_quant_batchmatmul 128
+VIDU_IMPL vidu_s3.refiner npu_fusion_attention -
+VIDU_IMPL vidu_s3.refiner attention_forward fused_attn_score
+VIDU_RUN avatar mini 1 1 32.7857773700016
+VIDU_RUN avatar mini 1 2 3.822674230003031

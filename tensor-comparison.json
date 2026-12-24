@@ -1,0 +1,66 @@
+[
+  {
+    "output": "backbone_infer-1",
+    "shape": [
+      1,
+      48,
+      1,
+      32,
+      18
+    ],
+    "mean_absolute_error": 0.0,
+    "p99_absolute_error": 0.0,
+    "max_absolute_error": 0.0,
+    "rmse": 0.0,
+    "relative_l2_groupwise": 0.0,
+    "cosine_similarity": 1.0
+  },
+  {
+    "output": "backbone_infer-2",
+    "shape": [
+      1,
+      48,
+      3,
+      32,
+      18
+    ],
+    "mean_absolute_error": 0.013993173285766883,
+    "p99_absolute_error": 0.0625,
+    "max_absolute_error": 0.158203125,
+    "rmse": 0.019250819009521098,
+    "relative_l2_groupwise": 0.02427566894285304,
+    "cosine_similarity": 0.9997056821905037
+  },
+  {
+    "output": "refiner_infer-1",
+    "shape": [
+      1,
+      48,
+      4,
+      64,
+      36
+    ],
+    "mean_absolute_error": 0.011371459361077575,
+    "p99_absolute_error": 0.06519698619842532,
+    "max_absolute_error": 0.29992222785949707,
+    "rmse": 0.018409198193606258,
+    "relative_l2_groupwise": 0.02324238632273513,
+    "cosine_similarity": 0.9997302080792113
+  },
+  {
+    "output": "refiner_infer-2",
+    "shape": [
+      1,
+      48,
+      3,
+      64,
+      36
+    ],
+    "mean_absolute_error": 0.034946928737295865,
+    "p99_absolute_error": 0.18644855916500092,
+    "max_absolute_error": 0.9849200248718262,
+    "rmse": 0.052728525206072484,
+    "relative_l2_groupwise": 0.06135835335604545,
+    "cosine_similarity": 0.9981160938754958
+  }
+]
