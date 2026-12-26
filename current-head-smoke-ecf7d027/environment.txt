@@ -1,0 +1,7 @@
+ENV vllm 0.36.0
+ENV vllm-ascend 0.30.0.post2.dev535+gd1b0a62c8.d20261217
+ENV torch 2.13.0+cpu
+ENV torch-npu 2.13.0.post1+dev20261216
+ENV diffusers 0.42.1
+ENV transformers 5.19.0
+ENV device Ascend910_9382

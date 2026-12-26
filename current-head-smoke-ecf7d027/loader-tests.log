@@ -1,0 +1,6 @@
+tests/diffusion/models/vidu_s3/test_pipeline.py::test_vidu_s3_lazy_loaders_propagate_diffusion_config[offline-mini] PASSED [ 25%]
+tests/diffusion/models/vidu_s3/test_pipeline.py::test_vidu_s3_lazy_loaders_propagate_diffusion_config[offline-pro] PASSED [ 50%]
+tests/diffusion/models/vidu_s3/test_pipeline.py::test_vidu_s3_lazy_loaders_propagate_diffusion_config[ar-step-mini] PASSED [ 75%]
+tests/diffusion/models/vidu_s3/test_pipeline.py::test_vidu_s3_lazy_loaders_propagate_diffusion_config[ar-step-pro] PASSED [100%]
+
+4 passed. pytest exit code: 0.

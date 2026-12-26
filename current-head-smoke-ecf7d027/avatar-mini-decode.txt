@@ -1,0 +1,6 @@
+Smoke exit code: 0
+ffmpeg -nostdin -hide_banner -xerror -i avatar-mini.mp4 -f null -
+Full decode exit code: 0
+ffmpeg -nostdin -hide_banner -xerror -i avatar-mini.mp4 -vf blackdetect=d=0.04:pix_th=0.02 -an -f null -
+Black intervals: 0
+SHA-256: 241cfaf7e94986adc30900ec997131a42c6629016e7568dd0766c22afd6be78a  avatar-mini.mp4
