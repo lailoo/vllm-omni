@@ -1,0 +1,21 @@
+{
+  "revision": "0cc30f76b6b45c6f0fa33d0a2837ae7e3389cc8b",
+  "device": "Ascend910_9382",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 608,
+      "height": 928,
+      "r_frame_rate": "24/1",
+      "nb_read_frames": "25"
+    }
+  ],
+  "blackdetect": {
+    "duration": 0.04,
+    "pixel_threshold": 0.02,
+    "intervals": 0
+  },
+  "smoke_and_decode_exit_code": 0,
+  "video_sha256": "88d76150f52caff9afc5112fc71c796584f8b707cd5924e9eafb41f027d965d5"
+}
