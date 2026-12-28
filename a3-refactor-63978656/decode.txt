@@ -1,0 +1,4 @@
+Full FFmpeg decode exit code: 0
+blackdetect=d=0.04:pix_th=0.02
+Detected black intervals: 0
+SHA-256: 241cfaf7e94986adc30900ec997131a42c6629016e7568dd0766c22afd6be78a  avatar-mini.mp4
