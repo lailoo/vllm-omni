@@ -1,0 +1,45 @@
+avatar-mini
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "avg_frame_rate": "24/1",
+      "nb_read_frames": "25"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "avg_frame_rate": "0/0",
+      "nb_read_frames": "49"
+    }
+  ]
+}
+Full FFmpeg decode: exit code 0
+blackdetect=d=0.04:pix_th=0.02: 0 detected black intervals
+SHA-256: 8abc66c2d3a509ed10bc3e24f949b7d984bdfe17c9e6b11de4fed774f8e033ae  avatar-mini.mp4
+
+avatar-mini-control
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "avg_frame_rate": "24/1",
+      "nb_read_frames": "25"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "avg_frame_rate": "0/0",
+      "nb_read_frames": "49"
+    }
+  ]
+}
+Full FFmpeg decode: exit code 0
+blackdetect=d=0.04:pix_th=0.02: 0 detected black intervals
+SHA-256: bb4a6634c4ca77a0f5e27c4ba739e954c01cb41d9d6b3e18b1155ee3d84d70d7  avatar-mini-control.mp4

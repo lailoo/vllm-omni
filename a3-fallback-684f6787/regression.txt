@@ -1,0 +1,3 @@
+pytest test_pipeline.py test_kernels.py -m 'cpu or (A3 and npu and cards_1)'
+393 passed, 65 deselected, 54 warnings in 19.24s
+Exit code: 0
