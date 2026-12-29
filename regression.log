@@ -1,0 +1,48 @@
+cfa60fdbbfe56f1c91e0c7f289277b385ae0e92f
+........................................................................ [ 15%]
+........................................................................ [ 30%]
+........................................................................ [ 46%]
+........................................................................ [ 61%]
+........................................................................ [ 77%]
+........................................................................ [ 92%]
+..................................                                       [100%]
+=============================== warnings summary ===============================
+vllm_omni/__init__.py:22
+  <worktree>/vllm-omni/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+  This typically happens in development mode before building.
+  Using fallback version 'dev'.
+    from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_audio_vae.py::test_install_audio_vae_fast_ops_folds_weight_norm_and_patches_matching_activations
+tests/diffusion/models/minimax_h3/test_minimax_h3_audio_vae.py::test_install_audio_vae_fast_ops_only_folds_real_weight_norm
+  <tmp>/venv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+    WeightNorm.apply(module, name, dim)
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[False]
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[True]
+  <worktree>/vllm-omni/vllm_omni/diffusion/utils/media_utils.py:725: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+    v_stream.width = width
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[False]
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[True]
+  <worktree>/vllm-omni/vllm_omni/diffusion/utils/media_utils.py:726: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+    v_stream.height = height
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[False]
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[True]
+  <worktree>/vllm-omni/vllm_omni/diffusion/utils/media_utils.py:727: DeprecationWarning: VideoStream.pix_fmt is deprecated; use VideoStream.cctx.pix_fmt instead
+    v_stream.pix_fmt = "yuv420p"
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[False]
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[True]
+  <worktree>/vllm-omni/vllm_omni/diffusion/utils/media_utils.py:732: DeprecationWarning: VideoStream.options is deprecated; use VideoStream.cctx.options instead
+    v_stream.options = options
+
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[False]
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py::test_preencode_starts_before_audio_offload_and_cleans_up_on_video_load_failure[True]
+  <worktree>/vllm-omni/vllm_omni/diffusion/utils/media_utils.py:747: DeprecationWarning: AudioStream.layout is deprecated; use AudioStream.cctx.layout instead
+    a_stream.layout = layout
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+466 passed, 13 warnings in 3.87s

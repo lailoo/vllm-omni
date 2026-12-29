@@ -1,0 +1,35 @@
+cfa60fdbbfe56f1c91e0c7f289277b385ae0e92f
+<worktree>/vllm-omni/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+objc[74704]: Class AVFFrameReceiver is implemented in both <tmp>/venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x11c7603e0) and <tmp>/venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x140288328). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[74704]: Class AVFAudioReceiver is implemented in both <tmp>/venv/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x11c760430) and <tmp>/venv/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x140288378). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+W1219 18:13:37.734000 74704 torch/_library/triton.py:54] Triton not available, find_triton_kernels = []
+FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+W1219 18:13:39.527000 74704 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+vLLM 0.35.0+cpu Torch 2.16.0.dev20261130 Transformers 5.25.1
+Input SHA256 464f9e1ccf87ffe4917992d1673fd88cd564084eed3afe7d30e7f6c8779434d1 audio latent [2, 32, 37]
+candidate.wav [1, 2, 29600] finite, stereo, 32000 Hz
+reference.wav [1, 2, 29600] finite, stereo, 32000 Hz
+Candidate and reference waveforms match bitwise.
+Encoder-only MPS run returned finite latents [20, 32] frames 10
+Original DAC sources and the torch.jit namespace were preserved.
+3cff4e1552ca5f603ec4d67f4c843f1d5f9fc0866d89c39e877179dba847d4dc  <workspace>/.reviews/rfc-1578-20261215/h3-audio-vae-compat/final-audio/candidate.wav
+3cff4e1552ca5f603ec4d67f4c843f1d5f9fc0866d89c39e877179dba847d4dc  <workspace>/.reviews/rfc-1578-20261215/h3-audio-vae-compat/final-audio/reference.wav
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "pcm_f32le",
+            "sample_rate": "32000",
+            "channels": 2,
+            "duration": "0.925000"
+        }
+    ]
+}
